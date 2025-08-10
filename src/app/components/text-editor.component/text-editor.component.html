@@ -1,0 +1,15 @@
+<div class="layout-column align-items-center mt-50">
+
+  <section class="layout-row align-items-center justify-content-center">
+    <input type="text" [(ngModel)]="texto" class="large" data-test-id="app-input"/>
+    <button class="" (click)="appendText()" data-test-id="append-button">Append</button>
+    <button class="" (click)="undo()"  data-test-id="undo-button">Undo</button>
+  </section>
+
+  <section class="layout-row align-items-center justify-content-center">
+      <div class="card">
+        <div class="card-text" data-test-id="output-field">{{mostrar}}</div>
+      </div>
+  </section>
+  <p>Exitoso</p>
+</div>
